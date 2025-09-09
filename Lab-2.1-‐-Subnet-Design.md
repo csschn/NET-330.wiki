@@ -10,4 +10,5 @@
 * ip helper-address x - enables DHCP relay agent to send DHCP requests to specified IP
 
 <img width="499" height="270" alt="image" src="https://github.com/user-attachments/assets/9d92db4f-d566-48ef-b431-2a7a61d9ad1c" />
+
 (Basic commands for router configuration of two subnets)
